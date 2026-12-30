@@ -1,0 +1,17 @@
+id = "fanctl"
+name = "fanctl"
+kind = "lib"
+status = "active"
+managed = true
+exempt = false
+autostart = false
+data_paths = []
+config_paths = ["./source.json"]
+git_policy = "private"
+
+[backup]
+"policy" = "preserve in place"
+
+[package]
+"profile" = "fanctl"
+"inputs" = ["fanctl.c", "fan_jobs.h", "source.json", "THIRD_PARTY_NOTICES.md"]
